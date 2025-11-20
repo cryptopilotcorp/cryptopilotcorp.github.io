@@ -88,34 +88,4 @@ If you are a parent or guardian and believe that your child has provided persona
 
 ## 7. Security
 
-We strive to use commercially acceptable means to protect information processed through Crypto Pilot. However, please remember that no method of transmission over the Internet or method of electronic storage is 100% secure, and we cannot guarantee absolute security.
-
----
-
-## 8. Your Choices
-
-Depending on your device and platform, you may have options to:
-
-- Limit ad tracking or reset the advertising identifier
-- Disable personalized ads
-- Control app permissions (such as network access)
-- Uninstall the app to stop all data collection through Crypto Pilot
-
-For more details, please refer to your device’s settings and documentation.
-
----
-
-## 9. Contact Us
-
-If you have any questions or concerns about this Privacy Policy or our data practices, you can contact us at:
-
-**Crypto Pilot**  
-Email: **cryptopilotcorp@gmail.com**
-
----
-
-## 10. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page.
-
-We recommend reviewing this Privacy Policy periodically for any changes. Your continued use of Crypto Pilot after any modifications will constitute acknowledgment of the changes and consent to be bound by the updated Privacy Policy.
+We strive to use commercially acceptable means to protect information processed through Crypto Pilot. However, please remember that no method of transmission over the Internet or method of electronic [...]
